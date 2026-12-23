@@ -33,7 +33,7 @@ Next.js 16, React 19, JavaScript, CSS, Prisma 7, SQLite (Turso when hosted)
 | `app/` | Pages and shared components |
 | `app/api/` | API routes for accounts, posts, likes, comments, follows and statistics |
 | `repos/` | Database queries |
-| `prisma/` | Database schema, migrations and the script that fills it with sample data |
+| `prisma/` | Database schema and the script that fills it with sample data |
 
 ## Running it
 
@@ -43,7 +43,7 @@ Needs [Bun](https://bun.sh).
 bun install
 mkdir -p prisma/db
 cp example.env .env
-bunx prisma migrate deploy
+bunx prisma db push
 bun prisma/seed.mjs
 bun run dev
 ```
